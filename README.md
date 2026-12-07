@@ -23,7 +23,7 @@
 | Project | What it is | Links |
 |---|---|---|
 | **Feedback Lens** | Course feedback into themes, next steps and early warning signals. Flask, Claude API, local removal of personal data, every quote verified. | [Live](https://feedback-lens-two.vercel.app/) · [Code](https://github.com/rikudi/feedback-lens) |
-| **Kaarto-Rengas** | Tyre shop in production: React, Node.js/Express and MongoDB, with size search, an admin dashboard and an AI customer service assistant. | [Live](https://kaartorengas.fi/) · private code |
+| **Kaarto-Rengas** | Tyre shop in production with an AI customer service assistant. | [Live](https://kaartorengas.fi/)|
 | **Hakkapeliitta 01** | Studded tyre modelled in Blender and shown in the browser with three.js. | [Live](https://tyredemo.rikukaartoaho.workers.dev/) |
 
 <br>
