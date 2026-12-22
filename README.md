@@ -25,7 +25,7 @@
 |---|---|---|
 | **Feedback Lens** | Course feedback into themes, next steps and early warning signals. Flask, Claude API, local removal of personal data, every quote verified. | [Live](https://feedback-lens-two.vercel.app/) · [Code](https://github.com/rikudi/feedback-lens) |
 | **Kaarto-Rengas** | Tyre shop in production with an AI customer service assistant. | [Live](https://kaartorengas.fi/)|
-| **Roadster Jump** | Playable recreation of the flying Roadster demo: jump over five vehicles and roll 360°. three.js with custom physics and self-made 3D models. | [Live](https://roadster-jump.rikukaartoaho.workers.dev/) · [Code](https://github.com/rikudi/roadster-jump) |
+| **Roadster Jump** | Playable recreation of the flying Roadster demo: jump over five vehicles and roll 360°. three.js with custom physics and self-made 3D models. | [Live](https://roadster-jump.rikukaartoaho.workers.dev/) |
 | **Hakkapeliitta 01** | Studded tyre modelled in Blender and shown in the browser with three.js. | [Live](https://tyredemo.rikukaartoaho.workers.dev/) |
 
 <br>
